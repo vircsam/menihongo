@@ -244,6 +244,147 @@ const NUMBER_GROUPS = [
   },
 ];
 
+const TIME_GROUPS = [
+  {
+    title: "Basic Time Words",
+    items: [
+      { jp: "時", romaji: "ji", meaning: "hour, o'clock" },
+      { jp: "分", romaji: "fun / pun", meaning: "minute" },
+      { jp: "半", romaji: "han", meaning: "half" },
+      { jp: "午前", romaji: "gozen", meaning: "AM (morning)" },
+      { jp: "午後", romaji: "gogo", meaning: "PM (afternoon)" },
+    ],
+  },
+  {
+    title: "Asking Time",
+    items: [
+      { jp: "今", romaji: "ima", meaning: "now" },
+      { jp: "何時", romaji: "nanji", meaning: "what time" },
+      { jp: "何分", romaji: "nanpun", meaning: "what minute" },
+    ],
+  },
+  {
+    title: "Days of the Week",
+    items: [
+      { jp: "月曜日", romaji: "getsuyoubi", meaning: "Monday" },
+      { jp: "火曜日", romaji: "kayoubi", meaning: "Tuesday" },
+      { jp: "水曜日", romaji: "suiyoubi", meaning: "Wednesday" },
+      { jp: "木曜日", romaji: "mokuyoubi", meaning: "Thursday" },
+      { jp: "金曜日", romaji: "kinyoubi", meaning: "Friday" },
+      { jp: "土曜日", romaji: "doyoubi", meaning: "Saturday" },
+      { jp: "日曜日", romaji: "nichiyoubi", meaning: "Sunday" },
+    ],
+  },
+  {
+    title: "Days (Dates of Month) 1-10",
+    items: [
+      { jp: "一日", romaji: "tsuitachi", meaning: "1st" },
+      { jp: "二日", romaji: "futsuka", meaning: "2nd" },
+      { jp: "三日", romaji: "mikka", meaning: "3rd" },
+      { jp: "四日", romaji: "yokka", meaning: "4th" },
+      { jp: "五日", romaji: "itsuka", meaning: "5th" },
+      { jp: "六日", romaji: "muika", meaning: "6th" },
+      { jp: "七日", romaji: "nanoka", meaning: "7th" },
+      { jp: "八日", romaji: "youka", meaning: "8th" },
+      { jp: "九日", romaji: "kokonoka", meaning: "9th" },
+      { jp: "十日", romaji: "tooka", meaning: "10th" },
+    ],
+  },
+  {
+    title: "Days (Dates of Month) 11-20",
+    items: [
+      { jp: "十一日", romaji: "juuichinichi", meaning: "11th" },
+      { jp: "十二日", romaji: "juuninichi", meaning: "12th" },
+      { jp: "十三日", romaji: "juusannichi", meaning: "13th" },
+      { jp: "十四日", romaji: "juuyokka", meaning: "14th" },
+      { jp: "十五日", romaji: "juugonichi", meaning: "15th" },
+      { jp: "十六日", romaji: "juurokunichi", meaning: "16th" },
+      { jp: "十七日", romaji: "juushichinichi", meaning: "17th" },
+      { jp: "十八日", romaji: "juuhachinichi", meaning: "18th" },
+      { jp: "十九日", romaji: "juukunichi", meaning: "19th" },
+      { jp: "二十日", romaji: "hatsuka", meaning: "20th" },
+    ],
+  },
+  {
+    title: "Days (Dates of Month) 21-31",
+    items: [
+      { jp: "二十一日", romaji: "nijuuichinichi", meaning: "21st" },
+      { jp: "二十二日", romaji: "nijuuninichi", meaning: "22nd" },
+      { jp: "二十三日", romaji: "nijuusannichi", meaning: "23rd" },
+      { jp: "二十四日", romaji: "nijuuyokka", meaning: "24th" },
+      { jp: "二十五日", romaji: "nijuugonichi", meaning: "25th" },
+      { jp: "二十六日", romaji: "nijuurokunichi", meaning: "26th" },
+      { jp: "二十七日", romaji: "nijuushichinichi", meaning: "27th" },
+      { jp: "二十八日", romaji: "nijuuhachinichi", meaning: "28th" },
+      { jp: "二十九日", romaji: "nijuukunichi", meaning: "29th" },
+      { jp: "三十日", romaji: "sanjuunichi", meaning: "30th" },
+      { jp: "三十一日", romaji: "sanjuuichinichi", meaning: "31st" },
+    ],
+  },
+  {
+    title: "Months",
+    items: [
+      { jp: "一月", romaji: "ichigatsu", meaning: "January" },
+      { jp: "二月", romaji: "nigatsu", meaning: "February" },
+      { jp: "三月", romaji: "sangatsu", meaning: "March" },
+      { jp: "四月", romaji: "shigatsu", meaning: "April" },
+      { jp: "五月", romaji: "gogatsu", meaning: "May" },
+      { jp: "六月", romaji: "rokugatsu", meaning: "June" },
+      { jp: "七月", romaji: "shichigatsu", meaning: "July" },
+      { jp: "八月", romaji: "hachigatsu", meaning: "August" },
+      { jp: "九月", romaji: "kugatsu", meaning: "September" },
+      { jp: "十月", romaji: "juugatsu", meaning: "October" },
+      { jp: "十一月", romaji: "juuichigatsu", meaning: "November" },
+      { jp: "十二月", romaji: "juunigatsu", meaning: "December" },
+    ],
+  },
+  {
+    title: "Relative Time Words",
+    items: [
+      { jp: "今日", romaji: "kyou", meaning: "today" },
+      { jp: "明日", romaji: "ashita", meaning: "tomorrow" },
+      { jp: "昨日", romaji: "kinou", meaning: "yesterday" },
+      { jp: "今週", romaji: "konshuu", meaning: "this week" },
+      { jp: "来週", romaji: "raishuu", meaning: "next week" },
+      { jp: "先週", romaji: "senshuu", meaning: "last week" },
+      { jp: "今月", romaji: "kongetsu", meaning: "this month" },
+      { jp: "来月", romaji: "raigetsu", meaning: "next month" },
+      { jp: "先月", romaji: "sengetsu", meaning: "last month" },
+      { jp: "今年", romaji: "kotoshi", meaning: "this year" },
+      { jp: "来年", romaji: "rainen", meaning: "next year" },
+      { jp: "去年", romaji: "kyonen", meaning: "last year" },
+    ],
+  },
+  {
+    title: "Duration & Frequency",
+    items: [
+      { jp: "毎日", romaji: "mainichi", meaning: "every day" },
+      { jp: "毎週", romaji: "maishuu", meaning: "every week" },
+      { jp: "毎月", romaji: "maitsuki", meaning: "every month" },
+      { jp: "朝", romaji: "asa", meaning: "morning" },
+      { jp: "昼", romaji: "hiru", meaning: "noon/daytime" },
+      { jp: "夜", romaji: "yoru", meaning: "night" },
+      { jp: "晩", romaji: "ban", meaning: "evening" },
+    ],
+  },
+];
+
+const TIME_TIPS = [
+  {
+    label: "Irregular dates",
+    detail:
+      "1st, 2nd, 3rd, 4th, 5th, 10th, 14th, 20th, 24th must be memorized.",
+  },
+  {
+    label: "4 in dates",
+    detail: "「よん」 is preferred over 「し」 for 4 in dates.",
+  },
+  {
+    label: "7 in dates",
+    detail: "「しち」 and 「なな」 both exist, but dates often use 「しち」.",
+  },
+];
+
 const TIPS = [
   {
     label: "ou / oo",
@@ -270,15 +411,17 @@ export default function LearningPage({
     selectedCategory === "all" || selectedCategory === "people";
   const showNumbers =
     selectedCategory === "all" || selectedCategory === "numbers and counting";
+  const showTime =
+    selectedCategory === "all" || selectedCategory === "time and duration";
 
   return (
     <section className="learning">
       <div className="learning-header">
         <h2>Learning Page</h2>
         <p className="muted">
-          People & Pronouns plus Numbers & Counting grouped for fast review.
-          This section is separate from the quiz filter so you can browse
-          without changing your practice flow.
+          People & Pronouns, Numbers & Counting, and Time & Duration grouped for
+          fast review. This section is separate from the quiz filter so you can
+          browse without changing your practice flow.
         </p>
         <CategoryFilter
           categories={filterCategories}
@@ -334,6 +477,45 @@ export default function LearningPage({
               </div>
             ))}
           </div>
+        </div>
+      ) : null}
+
+      {showTime ? (
+        <div className="learning-card card">
+          <h3>Time and Duration</h3>
+          <div className="learning-grid">
+            {TIME_GROUPS.map((group) => (
+              <div className="learning-section" key={group.title}>
+                <h4>{group.title}</h4>
+                <ul className="learning-list">
+                  {group.items.map((item, index) => (
+                    <li
+                      className="learning-item"
+                      key={`${group.title}-${index}`}
+                    >
+                      <span className="jp">{item.jp}</span>
+                      <span className="romaji">{item.romaji}</span>
+                      <span className="meaning">{item.meaning}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      ) : null}
+
+      {showTime ? (
+        <div className="learning-card card">
+          <h3>Time & Duration Tips (N5)</h3>
+          <ul className="tips-list">
+            {TIME_TIPS.map((tip) => (
+              <li key={tip.label}>
+                <span className="tip-label">{tip.label}</span>
+                <span className="tip-detail">{tip.detail}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       ) : null}
 

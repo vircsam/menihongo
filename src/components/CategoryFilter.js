@@ -3,6 +3,7 @@ import React from "react";
 function formatCategoryLabel(category) {
   if (category === "people") return "people & pronouns";
   if (category === "numbers and counting") return "numbers & counting";
+  if (category === "time and duration") return "time & duration";
   return category;
 }
 

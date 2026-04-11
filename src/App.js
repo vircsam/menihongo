@@ -6,7 +6,7 @@ import vocabData from "./data/vocab.json";
 import "./App.css";
 
 const STORAGE_KEY = "jlpt_n5_custom_words";
-const LEARNING_CATEGORIES = ["people", "numbers and counting"];
+const LEARNING_CATEGORIES = ["people", "numbers and counting", "time and duration"];
 const FILTER_CATEGORIES = ["all", ...LEARNING_CATEGORIES];
 
 export default function App() {
