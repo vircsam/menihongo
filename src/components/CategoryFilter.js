@@ -4,6 +4,7 @@ function formatCategoryLabel(category) {
   if (category === "people") return "people & pronouns";
   if (category === "numbers and counting") return "numbers & counting";
   if (category === "time and duration") return "time & duration";
+  if (category === "daily life and home") return "daily life & home";
   return category;
 }
 

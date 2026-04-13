@@ -369,6 +369,135 @@ const TIME_GROUPS = [
   },
 ];
 
+const DAILY_LIFE_GROUPS = [
+  {
+    title: "Home (House & Rooms)",
+    items: [
+      { jp: "家", romaji: "ie", meaning: "house" },
+      { jp: "部屋", romaji: "heya", meaning: "room" },
+      { jp: "台所", romaji: "daidokoro", meaning: "kitchen" },
+      { jp: "お風呂", romaji: "ofuro", meaning: "bath" },
+      { jp: "トイレ", romaji: "toire", meaning: "toilet" },
+      { jp: "玄関", romaji: "genkan", meaning: "entrance" },
+      { jp: "庭", romaji: "niwa", meaning: "garden" },
+    ],
+  },
+  {
+    title: "Furniture & Household Items",
+    items: [
+      { jp: "椅子", romaji: "isu", meaning: "chair" },
+      { jp: "机", romaji: "tsukue", meaning: "desk" },
+      { jp: "テーブル", romaji: "teeburu", meaning: "table" },
+      { jp: "ベッド", romaji: "beddo", meaning: "bed" },
+      { jp: "冷蔵庫", romaji: "reizouko", meaning: "refrigerator" },
+      { jp: "洗濯機", romaji: "sentakuki", meaning: "washing machine" },
+      { jp: "テレビ", romaji: "terebi", meaning: "TV" },
+      { jp: "エアコン", romaji: "eakon", meaning: "air conditioner" },
+      { jp: "電気", romaji: "denki", meaning: "electricity/light" },
+      { jp: "窓", romaji: "mado", meaning: "window" },
+      { jp: "ドア", romaji: "doa", meaning: "door" },
+      { jp: "カーテン", romaji: "kaaten", meaning: "curtain" },
+    ],
+  },
+  {
+    title: "Kitchen & Eating",
+    items: [
+      { jp: "ご飯", romaji: "gohan", meaning: "meal/rice" },
+      { jp: "朝ご飯", romaji: "asagohan", meaning: "breakfast" },
+      { jp: "昼ご飯", romaji: "hirugohan", meaning: "lunch" },
+      { jp: "晩ご飯", romaji: "bangohan", meaning: "dinner" },
+      { jp: "水", romaji: "mizu", meaning: "water" },
+      { jp: "お茶", romaji: "ocha", meaning: "tea" },
+      { jp: "皿", romaji: "sara", meaning: "plate" },
+      { jp: "茶碗", romaji: "chawan", meaning: "rice bowl" },
+      { jp: "コップ", romaji: "koppu", meaning: "cup/glass" },
+      { jp: "箸", romaji: "hashi", meaning: "chopsticks" },
+      { jp: "スプーン", romaji: "supuun", meaning: "spoon" },
+      { jp: "フォーク", romaji: "fooku", meaning: "fork" },
+    ],
+  },
+  {
+    title: "Daily Activities (Verbs)",
+    items: [
+      { jp: "起きる", romaji: "okiru", meaning: "to wake up" },
+      { jp: "寝る", romaji: "neru", meaning: "to sleep" },
+      { jp: "食べる", romaji: "taberu", meaning: "to eat" },
+      { jp: "飲む", romaji: "nomu", meaning: "to drink" },
+      { jp: "作る", romaji: "tsukuru", meaning: "to make" },
+      { jp: "買う", romaji: "kau", meaning: "to buy" },
+      { jp: "行く", romaji: "iku", meaning: "to go" },
+      { jp: "来る", romaji: "kuru", meaning: "to come" },
+      { jp: "帰る", romaji: "kaeru", meaning: "to return home" },
+    ],
+  },
+  {
+    title: "Cleaning & Household Chores",
+    items: [
+      { jp: "掃除", romaji: "souji", meaning: "cleaning" },
+      { jp: "洗濯", romaji: "sentaku", meaning: "laundry" },
+      { jp: "洗う", romaji: "arau", meaning: "to wash" },
+      { jp: "片付ける", romaji: "katazukeru", meaning: "to tidy up" },
+    ],
+  },
+  {
+    title: "Clothing (Daily Life)",
+    items: [
+      { jp: "服", romaji: "fuku", meaning: "clothes" },
+      { jp: "シャツ", romaji: "shatsu", meaning: "shirt" },
+      { jp: "ズボン", romaji: "zubon", meaning: "pants" },
+      { jp: "靴", romaji: "kutsu", meaning: "shoes" },
+      { jp: "帽子", romaji: "boushi", meaning: "hat" },
+    ],
+  },
+  {
+    title: "Bathroom & Personal Care",
+    items: [
+      { jp: "顔", romaji: "kao", meaning: "face" },
+      { jp: "手", romaji: "te", meaning: "hand" },
+      { jp: "歯", romaji: "ha", meaning: "tooth" },
+      { jp: "歯ブラシ", romaji: "haburashi", meaning: "toothbrush" },
+      { jp: "洗う", romaji: "arau", meaning: "to wash" },
+      { jp: "入る", romaji: "hairu", meaning: "to enter (bath)" },
+    ],
+  },
+  {
+    title: "Daily Routine Words",
+    items: [
+      { jp: "毎日", romaji: "mainichi", meaning: "every day" },
+      { jp: "いつも", romaji: "itsumo", meaning: "always" },
+      { jp: "ときどき", romaji: "tokidoki", meaning: "sometimes" },
+      { jp: "よく", romaji: "yoku", meaning: "often" },
+      { jp: "あまり", romaji: "amari", meaning: "not much" },
+      { jp: "全然", romaji: "zenzen", meaning: "not at all" },
+    ],
+  },
+  {
+    title: "Common Daily Expressions",
+    items: [
+      { jp: "いってきます", romaji: "ittekimasu", meaning: "I'm leaving (home)" },
+      { jp: "いってらっしゃい", romaji: "itterasshai", meaning: "take care" },
+      { jp: "ただいま", romaji: "tadaima", meaning: "I'm home" },
+      { jp: "おかえり", romaji: "okaeri", meaning: "welcome back" },
+      { jp: "おやすみ", romaji: "oyasumi", meaning: "good night" },
+    ],
+  },
+];
+
+const DAILY_LIFE_TIPS = [
+  {
+    label: "Ru-verbs",
+    detail: "Many daily-life verbs are ru-verbs (る verbs) → easier to conjugate.",
+  },
+  {
+    label: "Katakana",
+    detail: "Katakana words are borrowed English (TV, table, etc.).",
+  },
+  {
+    label: "Particles",
+    detail: "Learn verbs with particles: ご飯を食べる / 水を飲む.",
+  },
+];
+
 const TIME_TIPS = [
   {
     label: "Irregular dates",
@@ -413,15 +542,17 @@ export default function LearningPage({
     selectedCategory === "all" || selectedCategory === "numbers and counting";
   const showTime =
     selectedCategory === "all" || selectedCategory === "time and duration";
+  const showDailyLife =
+    selectedCategory === "all" || selectedCategory === "daily life and home";
 
   return (
     <section className="learning">
       <div className="learning-header">
         <h2>Learning Page</h2>
         <p className="muted">
-          People & Pronouns, Numbers & Counting, and Time & Duration grouped for
-          fast review. This section is separate from the quiz filter so you can
-          browse without changing your practice flow.
+          People & Pronouns, Numbers & Counting, Time & Duration, and Daily Life
+          & Home grouped for fast review. This section is separate from the quiz
+          filter so you can browse without changing your practice flow.
         </p>
         <CategoryFilter
           categories={filterCategories}
@@ -510,6 +641,45 @@ export default function LearningPage({
           <h3>Time & Duration Tips (N5)</h3>
           <ul className="tips-list">
             {TIME_TIPS.map((tip) => (
+              <li key={tip.label}>
+                <span className="tip-label">{tip.label}</span>
+                <span className="tip-detail">{tip.detail}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+
+      {showDailyLife ? (
+        <div className="learning-card card">
+          <h3>Daily Life & Home</h3>
+          <div className="learning-grid">
+            {DAILY_LIFE_GROUPS.map((group) => (
+              <div className="learning-section" key={group.title}>
+                <h4>{group.title}</h4>
+                <ul className="learning-list">
+                  {group.items.map((item, index) => (
+                    <li
+                      className="learning-item"
+                      key={`${group.title}-${index}`}
+                    >
+                      <span className="jp">{item.jp}</span>
+                      <span className="romaji">{item.romaji}</span>
+                      <span className="meaning">{item.meaning}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      ) : null}
+
+      {showDailyLife ? (
+        <div className="learning-card card">
+          <h3>Daily Life Tips (N5)</h3>
+          <ul className="tips-list">
+            {DAILY_LIFE_TIPS.map((tip) => (
               <li key={tip.label}>
                 <span className="tip-label">{tip.label}</span>
                 <span className="tip-detail">{tip.detail}</span>
